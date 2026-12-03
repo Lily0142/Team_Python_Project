@@ -73,6 +73,7 @@ def model_data(x, y):
     new_velocity = model.predict([[5]])
     print(f"5s -> {new_velocity} m/s")
 
+
     #Calculate predicted velocities
     y_pred = model_predict(X)
     #print R2
