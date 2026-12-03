@@ -43,6 +43,7 @@ def load_data():
             print("Error: Invalid data")
             return None, None
 
+
         return times, velocities
 
 
