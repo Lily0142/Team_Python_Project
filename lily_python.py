@@ -83,6 +83,7 @@ def model_data(x, y):
 
     return model, y_pred, r2
 
+
 #Plot linear regression
 def plot_regression(x, y, y_pred):
     plt.figure(figsize=(7,5))
