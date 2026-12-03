@@ -86,7 +86,7 @@ def model_data(x, y):
 #Plot linear regression
 def plot_regression(x, y, y_pred):
     plt.figure(figsize=(7,5))
-    plt.scatter(x, y, color = "purple, s=15, label="Actual Data")
+    plt.scatter(x, y, color = "purple", s=15, label="Actual Data")
     plt.plot(x, y_pred, color="pink", label="Regression Line")
     plt.xlabel("Time (s)")
     plt.ylabel("Velocity (m/s)")

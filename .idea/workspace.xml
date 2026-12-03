@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="create function to process the data">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lily_python.py" beforeDir="false" afterPath="$PROJECT_DIR$/lily_python.py" afterDir="false" />
-    </list>
+    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="add R2 and print it" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -149,7 +146,39 @@
       <option name="project" value="LOCAL" />
       <updated>1796314510230</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="create function to model data, find best fit line equation, intercept, predict velocities">
+      <option name="closed" value="true" />
+      <created>1796314804181</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314804181</updated>
+    </task>
+    <task id="LOCAL-00011" summary="test prediction of velocity">
+      <option name="closed" value="true" />
+      <created>1796314831609</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314831609</updated>
+    </task>
+    <task id="LOCAL-00012" summary="predict velocities">
+      <option name="closed" value="true" />
+      <created>1796314980962</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314980962</updated>
+    </task>
+    <task id="LOCAL-00013" summary="add R2 and print it">
+      <option name="closed" value="true" />
+      <created>1796315005832</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796315005832</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -198,7 +227,11 @@
     <MESSAGE value="skip header, transfrom text to number andd times and velocities to empy list" />
     <MESSAGE value="handle the file if issues" />
     <MESSAGE value="create function to process the data" />
-    <option name="LAST_COMMIT_MESSAGE" value="create function to process the data" />
+    <MESSAGE value="create function to model data, find best fit line equation, intercept, predict velocities" />
+    <MESSAGE value="test prediction of velocity" />
+    <MESSAGE value="predict velocities" />
+    <MESSAGE value="add R2 and print it" />
+    <option name="LAST_COMMIT_MESSAGE" value="add R2 and print it" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
