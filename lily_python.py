@@ -11,6 +11,7 @@ from sklearn.linear_model import LinearRegression
 #to measure how well our model fits
 from sklearn.linear_model import r2_score
 
+
 #Load the data
 def load_data():
     #create empty lists
