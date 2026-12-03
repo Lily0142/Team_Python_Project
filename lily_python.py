@@ -25,7 +25,7 @@ def load_data():
             """The data does not need to be cleaned because it comes from an experiment I did in my first semester and there are no missing or invalid data and all values make sense"""
 
             reader = csv.reader(file)
-            next(reaader) #skip the header
+            next(reader) #skip the header
             for row in reader:
                 times.append(float(row[0])) #tramsform text to number
                 velocities.append(float(row[1]))
