@@ -58,8 +58,7 @@ def process_data(times, velocities):
     y = velocity
     return x, y
 
-
-#linear regression
+# linear regression
 def model_data(x, y):
 
     model = LinearRegression()
