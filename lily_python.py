@@ -75,7 +75,7 @@ def model_data(x, y):
 
 
     #Calculate predicted velocities
-    y_pred = model_predict(X)
+    y_pred = model.predict(x)
     #print R2
     r2 = r2_score(y, y_pred)
     print(f"R^2: {r2:.3f}")
