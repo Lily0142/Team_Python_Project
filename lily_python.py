@@ -5,7 +5,7 @@ import csv
 #arrays for scikit-learn
 import numpy as np
 #scatter plot and line plots
-import matplotlib.pylot
+import matplotlib.pyplot
 #linear regression
 from sklearn.linear_model import LinearRegression
 #to measure how well our model fits
