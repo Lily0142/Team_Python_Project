@@ -30,21 +30,21 @@ def load_data():
                 times.append(float(row[0])) #tramsform text to number
                 velocities.append(float(row[1]))
 
-        #handle file if issues
-        except FileNotFoundError:
-            pritn("Error: File not found")
-            return None, None
+    #handle file if issues
+    except FileNotFoundError:
+        pritn("Error: File not found")
+        return None, None
 
-        except IndexError:
-            print("Error: Index not found")
-            return None, None
+    except IndexError:
+        print("Error: Index not found")
+        return None, None
 
-        except ValueError:
-            print("Error: Invalid data")
-            return None, None
+    except ValueError:
+        print("Error: Invalid data")
+        return None, None
 
 
-        return times, velocities
+    return times, velocities
 
 
 
