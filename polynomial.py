@@ -11,4 +11,13 @@ def polynomial_regression(x,y,degree=2):
     model = LinearRegression()
     model.fit(x_poly, y)
     y_prediction = model.predict(x_poly)
-    return poly_features, y_predictions
+    #calculate r^2 value
+    r2 = r2_score(y,y_prediction)
+    #print r2
+    print(f"R^2: {r2:.3f}")
+    #predict velocity at same time as linear regression
+    predict_velocity = model.predict([[5]])
+    print(f"5s -> {predict_velocity:.2f} m/s")
+    return poly_features, y_predictions, r2, model
+
+
