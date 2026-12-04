@@ -16,8 +16,22 @@ def polynomial_regression(x,y,degree=2):
     #print r2
     print(f"R^2: {r2:.3f}")
     #predict velocity at same time as linear regression
-    predict_velocity = model.predict([[5]])
+    predict_velocity = model.predict(poly_features.transform([[5]]))
     print(f"5s -> {predict_velocity:.2f} m/s")
-    return poly_features, y_predictions, r2, model
+    return poly_features, y_prediction, r2, model
+
+#plot polynomial regression
+def plot_polynomial(x,y,y_prediction):
+    #polynomial curve added to the graph
+    plt.figure(figsize=(8,5))
+    plt.scatter(x,y, color="pink", s=15, label="Actual data") #for the data
+    plt.plot(x,y_predictions, color = "teal") #polynomial regression curve
+    plt.title("Velocity (m/s) as a function of time (s)")
+    plt.xlabel("Time (s)")
+    plt.ylabel("Velocity (m/s)")
+    plt.grid(True)
+    plt.legend()
+    plt.savefig("plot3_polynomial.png", dpi=150, bbox_inches="tight")
+    plt.show()
 
 
