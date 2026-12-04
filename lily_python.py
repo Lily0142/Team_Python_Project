@@ -32,7 +32,7 @@ def load_data():
 
     #handle file if issues
     except FileNotFoundError:
-        pritn("Error: File not found")
+        print("Error: File not found")
         return None, None
 
     except IndexError:
