@@ -229,14 +229,24 @@ def main():
     plot_density(y)
 
     #call back to linear regression and plot prediction line
-    print("\n Linear regression") #title
+    print("\nLinear regression") #title
     model, y_pred, r2_linear = model_data(x,y)
     plot_regression(x,y,y_pred, r2_linear)
 
     #Call back to polynomial regression and plot prediction curve
-    print("\n Polynomial regression (degree = 2")#title
-    poly_features, y_prediction, r2_poly, model = polynomial_regression(x,y,2)
-    plot_polynomial(x,y,y_pred,y_prediction, r2_linear, r2_poly)
+    print("\nPolynomial regression (degree = 2") #title
+    poly_features, y_prediction, r2_poly, poly_model = polynomial_regression(x,y,2)
+    plot_polynomial(x,y,y_pred, y_prediction, r2_linear, r2_poly)
+
+    #compare two models
+    if r2_poly > r2_linear:
+        print("\nThe polynomial model fits the data better than the linear model because it has a higher R2"
+              "than the linear model.")
+    elif r2_poly < r2_linear:
+        print("\nThe polynomial model does not fit better than the linear model because the linear model has a "
+              "higher R2 than the polynomial model.")
+    else:
+        print("\nBoth models have the same R2.")
 
     #Save results in csv file
     save_results(x,y,y_pred,y_prediction)
