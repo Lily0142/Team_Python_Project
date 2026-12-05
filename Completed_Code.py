@@ -79,7 +79,7 @@ def model_data(x, y):
     b=model.intercept_ #intercept
     #print the slope and intercept
     print(f"Slope: {m:.3f} m/s**2")
-    print(f"Intercept: {b:.3f}m/s")
+    print(f"Intercept: {b:.3f} m/s")
 
     #predict the velocity for 2 sec (test model)
     new_velocity = model.predict([[2]])
@@ -138,7 +138,7 @@ def plot_line(x,y):
     #Line plot of the measured velocity to show how it changes over time
     plt.figure(figsize=(8,5))
     plt.plot(x,y,color="teal", label="Measured velocity")
-    #horizontal line at v=0 is where the line crosses it is the highest point of the flight
+    #horizontal line at v=0, where the line crosses it is the highest point of the flight
     plt.axhline(0, color="red", linestyle="--", label="v=0 (highest point)")
     plt.title("Change of the Rocket Velocity Over Time")
     plt.xlabel("Time (s)")
@@ -164,7 +164,7 @@ def plot_density(y):
 #save the results
 def save_results(x,y,y_pred,y_prediction):
     #Write the measured and predicted velocities to a CSV file using open() and write()
-    #Write mode to create the file (or replace it if it already exists
+    #Write mode to create the file (or replace it if it already exists)
     with open("rocket_results.csv", "w") as file:
         #Header row with the name and the unit of each column
         file.write("time_s,measured_velocity_ms,linear_prediction_ms,polynomial_prediction_ms,"
@@ -172,7 +172,7 @@ def save_results(x,y,y_pred,y_prediction):
         for i in range(len(y)):
             t=x[i][0] #x is a column, so the time is the first element of each row
             #error = measured velocity - predicted velocity
-            file.write(f"{t}, {y[i]:.4f}, {y_pred[i]:.4f}, {y_prediction[i]:.4f},"
+            file.write(f"{t},{y[i]:.4f},{y_pred[i]:.4f},{y_prediction[i]:.4f},"
                        f"{y[i]-y_pred[i]:.4f},{y[i]-y_prediction[i]:.4f}\n")
     print("\nResults saved in rocket_results.csv")
 
