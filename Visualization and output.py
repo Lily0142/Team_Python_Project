@@ -26,5 +26,10 @@ def plot_line(x,y):
     plt.ylabel("Velocity (m/s)")
     plt.grid(True)
     plt.legend()
-    plt.savefig("plot2_line.png", dpi=150, bbox_inches="tight")
+    plt.savefig("plot2_line.png", dpi=150, bbox_inches="tight") #save figure
     plt.show()
+
+#plot the density plot
+def plot_density(y):
+    #Density plot of the velocity values
+    plt.figure(figsize=(7,5))
