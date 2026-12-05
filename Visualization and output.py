@@ -47,3 +47,8 @@ def save_results(x,y,y_pred,y_prediction):
     #Write the measured and predicted velocities to a CSV file using open() and write()
     #Write mode to create the file (or replace it if it already exists
     with open("rocket_results.csv", "w") as file:
+        #Header row with the name and the unit of each column
+        file.write("time_s, measured_velocity_ms, linear_prediction_ms, polynomial_prediction_ms,"
+                   "linear_error_ms, polynomial_error_ms\n")
+        for i in range(len(y)):
+            t=x[i][0] #x is a column, so the time is the first element of each row
