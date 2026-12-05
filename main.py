@@ -1,17 +1,12 @@
-#@Lily Adams, Kira St-Gelais, Melanie Kababejian
+#@authors: Lily Adams, Kira St-Gelais, Melanie Kababejian
 """Rocket Project Analysis"""
 
-#to read csv file
-import csv
-#arrays for scikit-learn
-import numpy as np
-#scatter plot and line plots
-import matplotlib.pyplot as plt
-#linear regression
-from sklearn.linear_model import LinearRegression
-from sklearning.preprocessing import PolynomialFeatures #required for polynomial regression
-#to measure how well our model fits
-from sklearn.linear_model import r2_score
+import csv #to read csv file
+import numpy as np #arrays for scikit-learn
+import matplotlib.pyplot as plt #scatter plot and line plots
+from sklearn.linear_model import LinearRegression #linear regression
+from sklearning.preprocessing import PolynomialFeatures #polynomial regression
+from sklearn.linear_model import r2_score #to measure how well our model fits
 import matplotlib.pyplot as plt #scatter and line plots
 import seaborn as sns #density plot
 
