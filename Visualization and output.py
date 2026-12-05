@@ -26,3 +26,5 @@ def plot_line(x,y):
     plt.ylabel("Velocity (m/s)")
     plt.grid(True)
     plt.legend()
+    plt.savefig("plot2_line.png", dpi=150, bbox_inches="tight")
+    plt.show()
