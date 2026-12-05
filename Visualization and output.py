@@ -5,3 +5,7 @@ import seaborn as sns #density plot
 def plot_data(x, y):
     #Scatter plot of the measured velocity against time
     plt.figure(figsize=(7,5))
+    plt.scatter(x,y,color="magenta", s=15, label="Measured velocity")
+    plt.title("Rocket Velocity vs Time")
+    plt.xlabel("Time (s)")
+    plt.ylabel("Velocity (m/s)")
