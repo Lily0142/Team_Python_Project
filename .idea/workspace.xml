@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="missing assignments in callbacks">
+    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="i added compared the linear model and the polynomial model in the main function">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Data visualization and ouput data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/physics_data_rocket.csv" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,29 +37,29 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Lily0142/Team_Python_Project&quot;,
-    &quot;accountId&quot;: &quot;a7f17b8d-2b4c-4580-a3ff-7e2293c92e54&quot;
+    &quot;url&quot;: &quot;https://github.com/Lily0142/Team_Python_Project.git&quot;,
+    &quot;accountId&quot;: &quot;9c13ee27-e2f1-4e4a-aa21-16af48860161&quot;
   }
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.000000003978559" />
-      <entry key="S10" value="1.0001542276592605" />
-      <entry key="S30" value="1.181796105777487" />
-      <entry key="S60" value="2.428983816742173" />
-      <entry key="M2" value="7.5504862863967555" />
-      <entry key="M5" value="28.17201160375375" />
-      <entry key="M10" value="64.57874923740957" />
-      <entry key="M15" value="94.12935640489962" />
-      <entry key="M30" value="145.63161952346573" />
-      <entry key="H1" value="185.23659249668634" />
-      <entry key="H2" value="210.04217795449716" />
-      <entry key="H4" value="223.9576951586219" />
-      <entry key="D1" value="236.41061101726015" />
-      <entry key="W1" value="238.62801518878553" />
+      <entry key="MS100" value="1.0542584880232977" />
+      <entry key="MS500" value="2.045690897908362" />
+      <entry key="S2" value="5.709978665319366" />
+      <entry key="S5" value="11.058164338648425" />
+      <entry key="S10" value="17.01711557922287" />
+      <entry key="S30" value="33.76277965162698" />
+      <entry key="S60" value="51.6683737416174" />
+      <entry key="M2" value="72.06417804590535" />
+      <entry key="M5" value="100.42705910528437" />
+      <entry key="M10" value="134.41399941355516" />
+      <entry key="M15" value="164.9708173484288" />
+      <entry key="M30" value="227.95310094184086" />
+      <entry key="H1" value="284.37475964076026" />
+      <entry key="H2" value="322.9705988268602" />
+      <entry key="H4" value="345.66145134082285" />
+      <entry key="D1" value="366.5792444049797" />
+      <entry key="W1" value="370.36343155270663" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -79,23 +81,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="9.9019480448245E-4" />
-      <entry key="MS500" value="0.2506941089752694" />
-      <entry key="S2" value="0.707597080163328" />
-      <entry key="S5" value="0.8707919686044777" />
-      <entry key="S10" value="0.9333165472357536" />
-      <entry key="S30" value="1.1589833796882518" />
-      <entry key="S60" value="2.4170649478220128" />
-      <entry key="M2" value="7.542076186682235" />
-      <entry key="M5" value="28.158906663539085" />
-      <entry key="M10" value="64.5591137643981" />
-      <entry key="M15" value="94.10881006279584" />
-      <entry key="M30" value="145.61489369065532" />
-      <entry key="H1" value="185.22578960538317" />
-      <entry key="H2" value="210.0360215676695" />
-      <entry key="H4" value="223.95440666921874" />
-      <entry key="D1" value="236.41003171184497" />
-      <entry key="W1" value="238.62793163856207" />
+      <entry key="MS100" value="1.0194288051804037" />
+      <entry key="MS500" value="2.034571313978466" />
+      <entry key="S2" value="5.702544658790008" />
+      <entry key="S5" value="11.052130639789508" />
+      <entry key="S10" value="17.009348487438203" />
+      <entry key="S30" value="33.72965462980264" />
+      <entry key="S60" value="51.61002434073468" />
+      <entry key="M2" value="72.00045718901323" />
+      <entry key="M5" value="100.38189515520023" />
+      <entry key="M10" value="134.3805261744153" />
+      <entry key="M15" value="164.94159150339704" />
+      <entry key="M30" value="227.93113414247827" />
+      <entry key="H1" value="284.3604485236245" />
+      <entry key="H2" value="322.9623048332743" />
+      <entry key="H4" value="345.65697009610375" />
+      <entry key="D1" value="366.5784462365978" />
+      <entry key="W1" value="370.36331620398914" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -116,6 +118,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/melaniekababejian/PycharmProjects/Team_Python_Project",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -125,8 +128,13 @@
     "settings.editor.selected.configurable": "vcs.Git"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
   <component name="RunManager">
-    <configuration name="Completed_Code" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+    <configuration name="Completed_Code" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="Team_Python_Project" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -150,6 +158,11 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.Completed_Code" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -358,37 +371,37 @@
       <option name="project" value="LOCAL" />
       <updated>1796448173659</updated>
     </task>
-    <task id="LOCAL-00025" summary="started writing main function &amp; callback to open data file">
+    <task id="LOCAL-00025" summary="fixing the imports">
       <option name="closed" value="true" />
-      <created>1796485982373</created>
+      <created>1796448352843</created>
       <option name="number" value="00025" />
       <option name="presentableId" value="LOCAL-00025" />
       <option name="project" value="LOCAL" />
-      <updated>1796485982373</updated>
+      <updated>1796448352843</updated>
     </task>
-    <task id="LOCAL-00026" summary="added process data and scatter, density and line plot">
+    <task id="LOCAL-00026" summary="cleaning up the code">
       <option name="closed" value="true" />
-      <created>1796487460450</created>
+      <created>1796448597150</created>
       <option name="number" value="00026" />
       <option name="presentableId" value="LOCAL-00026" />
       <option name="project" value="LOCAL" />
-      <updated>1796487460450</updated>
+      <updated>1796448597150</updated>
     </task>
-    <task id="LOCAL-00027" summary="finished main function">
+    <task id="LOCAL-00027" summary="cleaning up the code.">
       <option name="closed" value="true" />
-      <created>1796488141405</created>
+      <created>1796448785577</created>
       <option name="number" value="00027" />
       <option name="presentableId" value="LOCAL-00027" />
       <option name="project" value="LOCAL" />
-      <updated>1796488141405</updated>
+      <updated>1796448785577</updated>
     </task>
-    <task id="LOCAL-00028" summary="missing assignments in callbacks">
+    <task id="LOCAL-00028" summary="i added compared the linear model and the polynomial model in the main function">
       <option name="closed" value="true" />
-      <created>1796490826324</created>
+      <created>1796489510860</created>
       <option name="number" value="00028" />
       <option name="presentableId" value="LOCAL-00028" />
       <option name="project" value="LOCAL" />
-      <updated>1796490826324</updated>
+      <updated>1796489510860</updated>
     </task>
     <option name="localTasksCounter" value="29" />
     <servers />
@@ -451,10 +464,10 @@
     <MESSAGE value="fixing code for Polynomial regression" />
     <MESSAGE value="adding r2 on linear regression graph and saving figure properly" />
     <MESSAGE value="fixing a few details" />
-    <MESSAGE value="started writing main function &amp; callback to open data file" />
-    <MESSAGE value="added process data and scatter, density and line plot" />
-    <MESSAGE value="finished main function" />
-    <MESSAGE value="missing assignments in callbacks" />
-    <option name="LAST_COMMIT_MESSAGE" value="missing assignments in callbacks" />
+    <MESSAGE value="fixing the imports" />
+    <MESSAGE value="cleaning up the code" />
+    <MESSAGE value="cleaning up the code." />
+    <MESSAGE value="i added compared the linear model and the polynomial model in the main function" />
+    <option name="LAST_COMMIT_MESSAGE" value="i added compared the linear model and the polynomial model in the main function" />
   </component>
 </project>
