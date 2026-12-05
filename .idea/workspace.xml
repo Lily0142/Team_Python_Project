@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="finished main function">
+    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="missing assignments in callbacks">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Completed_Code.py" beforeDir="false" afterPath="$PROJECT_DIR$/Completed_Code.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -383,7 +382,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796488141405</updated>
     </task>
-    <option name="localTasksCounter" value="28" />
+    <task id="LOCAL-00028" summary="missing assignments in callbacks">
+      <option name="closed" value="true" />
+      <created>1796490826324</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1796490826324</updated>
+    </task>
+    <option name="localTasksCounter" value="29" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -423,7 +430,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="create function to open data and create empty lists" />
     <MESSAGE value="add import" />
     <MESSAGE value="add comment: explain the data and why don't need to clean" />
     <MESSAGE value="skip header, transfrom text to number andd times and velocities to empy list" />
@@ -448,6 +454,7 @@
     <MESSAGE value="started writing main function &amp; callback to open data file" />
     <MESSAGE value="added process data and scatter, density and line plot" />
     <MESSAGE value="finished main function" />
-    <option name="LAST_COMMIT_MESSAGE" value="finished main function" />
+    <MESSAGE value="missing assignments in callbacks" />
+    <option name="LAST_COMMIT_MESSAGE" value="missing assignments in callbacks" />
   </component>
 </project>
