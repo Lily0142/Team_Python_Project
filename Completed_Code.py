@@ -112,7 +112,7 @@ def plot_regression(x, y, y_pred, r2):
 """
 Linear regression relation:
 From the graph and the linear regression, we can see that as time passes, the velocity decreases until it reaches 0 and then it becomes negative
-This makes sens because this is a physics experiment where we launched a rocket into the air and calculated its vertical velocity componant over time after it reached its maximal height
+This makes sens because this is a physics experiment where we launched a rocket into the air and calculated its vertical velocity component over time after it reached its maximal height
 The data is not perfect because the data analyzer used to convert the video of our rocket into real data was not very precise
 The R2 value represents how well the trendline fits the data points
 In this case, it is 0.931
@@ -194,6 +194,7 @@ def polynomial_regression(x,y,degree=2):
     #predict velocity at same time as linear regression
     new_velocity = model.predict(poly_features.transform([[2]]))
     print(f"2s -> {new_velocity[0]:.2f} m/s")
+
     return poly_features, y_prediction, r2, model
 
 #plot polynomial regression

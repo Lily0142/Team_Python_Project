@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="numerical summary of the velocity">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="fixing code for Polynomial regression">
       <change beforePath="$PROJECT_DIR$/Completed_Code.py" beforeDir="false" afterPath="$PROJECT_DIR$/Completed_Code.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -42,23 +41,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000002372110686" />
-      <entry key="S5" value="1.0042772789176844" />
-      <entry key="S10" value="1.146677235075498" />
-      <entry key="S30" value="3.7264497602561466" />
-      <entry key="S60" value="8.524400949574943" />
-      <entry key="M2" value="17.28423764694414" />
-      <entry key="M5" value="45.81959541742512" />
-      <entry key="M10" value="83.92903930762543" />
-      <entry key="M15" value="107.27131919644258" />
-      <entry key="M30" value="140.14496498703036" />
-      <entry key="H1" value="161.47065759018705" />
-      <entry key="H2" value="173.65729294730502" />
-      <entry key="H4" value="180.17695924027527" />
-      <entry key="D1" value="185.84111903041145" />
-      <entry key="W1" value="186.83390540542123" />
+      <entry key="MS100" value="1.0000008302316827" />
+      <entry key="MS500" value="1.1039019046423821" />
+      <entry key="S2" value="2.2975545680376643" />
+      <entry key="S5" value="4.006491921762144" />
+      <entry key="S10" value="5.620397317513106" />
+      <entry key="S30" value="8.721426865191171" />
+      <entry key="S60" value="11.804245586015854" />
+      <entry key="M2" value="16.640849402077052" />
+      <entry key="M5" value="35.78694549782635" />
+      <entry key="M10" value="71.60464034523699" />
+      <entry key="M15" value="98.33857138178733" />
+      <entry key="M30" value="141.12427493547992" />
+      <entry key="H1" value="171.72318937611237" />
+      <entry key="H2" value="190.12685184376892" />
+      <entry key="H4" value="200.23361693108475" />
+      <entry key="D1" value="209.1578800085964" />
+      <entry key="W1" value="210.73564541837797" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -80,23 +79,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9330329915368074" />
-      <entry key="MS500" value="0.9862327044933592" />
-      <entry key="S2" value="0.9965404554090914" />
-      <entry key="S5" value="1.0024743188621148" />
-      <entry key="S10" value="1.139777288246243" />
-      <entry key="S30" value="3.6928115088630964" />
-      <entry key="S60" value="8.47690353107355" />
-      <entry key="M2" value="17.232771993427598" />
-      <entry key="M5" value="45.76928682004299" />
-      <entry key="M10" value="83.88770943657227" />
-      <entry key="M15" value="107.2377672012134" />
-      <entry key="M30" value="140.12419887679317" />
-      <entry key="H1" value="161.4590347806158" />
-      <entry key="H2" value="173.65113511838328" />
-      <entry key="H4" value="180.17378870553173" />
-      <entry key="D1" value="185.84057743441838" />
-      <entry key="W1" value="186.83382770593892" />
+      <entry key="MS100" value="0.9395229455734231" />
+      <entry key="MS500" value="1.035922121094981" />
+      <entry key="S2" value="1.9668085821173997" />
+      <entry key="S5" value="3.7110732507897777" />
+      <entry key="S10" value="5.420601273104743" />
+      <entry key="S30" value="8.638694524209768" />
+      <entry key="S60" value="11.760052507700387" />
+      <entry key="M2" value="16.614228097304597" />
+      <entry key="M5" value="35.75969693302146" />
+      <entry key="M10" value="71.57526315675833" />
+      <entry key="M15" value="98.31163895540762" />
+      <entry key="M30" value="141.10521470654757" />
+      <entry key="H1" value="171.71173657503746" />
+      <entry key="H2" value="190.12055941995771" />
+      <entry key="H4" value="200.23031699800842" />
+      <entry key="D1" value="209.1573075518795" />
+      <entry key="W1" value="210.7355630734606" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -308,7 +307,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796446735228</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL-00022" summary="fixing code for Polynomial regression">
+      <option name="closed" value="true" />
+      <created>1796447614426</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1796447614426</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -370,6 +377,7 @@
     <MESSAGE value="adding comments" />
     <MESSAGE value="checking for suspicious values (negative time or an impossible velocity)" />
     <MESSAGE value="numerical summary of the velocity" />
-    <option name="LAST_COMMIT_MESSAGE" value="numerical summary of the velocity" />
+    <MESSAGE value="fixing code for Polynomial regression" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixing code for Polynomial regression" />
   </component>
 </project>
