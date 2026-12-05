@@ -41,3 +41,9 @@ def plot_density(y):
     plt.legend()
     plt.savefig("plot3_density.png", dpi=150, bbox_inches="tight")
     plt.show()
+
+#save the results
+def save_results(x,y,y_pred,y_prediction):
+    #Write the measured and predicted velocities to a CSV file using open() and write()
+    #Write mode to create the file (or replace it if it already exists
+    with open("rocket_results.csv", "w") as file:
