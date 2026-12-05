@@ -9,8 +9,13 @@ import numpy as np
 import matplotlib.pyplot as plt
 #linear regression
 from sklearn.linear_model import LinearRegression
+from sklearning.preprocessing import PolynomialFeatures #required for polynomial regression
 #to measure how well our model fits
 from sklearn.linear_model import r2_score
+import matplotlib.pyplot as plt #scatter and line plots
+import seaborn as sns #density plot
+
+
 
 
 #Load the data
@@ -106,5 +111,97 @@ The data is not perfect because the data analyzer used to convert the video of o
 The R2 value represents how well the trendline fits the data points
 In this case, it is 0.931
 """
+
+
+
+#plot the data (scatter plot)
+def plot_data(x, y):
+    #Scatter plot of the measured velocity against time
+    plt.figure(figsize=(7,5))
+    plt.scatter(x,y,color="magenta", s=15, label="Measured velocity")
+    plt.title("Rocket Velocity vs Time")
+    plt.xlabel("Time (s)")
+    plt.ylabel("Velocity (m/s)")
+    plt.grid(True)
+    plt.legend()
+    plt.savefig("plot1_scatter.png", dpi=150, bbox_inches="tight") #save figure
+    plt.show()
+
+#plot the line plot
+def plot_line(x,y):
+    #Line plot of the measured velocity to show how it changes over time
+    plt.figure(figsize=(8,5))
+    plt.plot(x,y,color="teal", label="Measured velocity")
+    #horizontal line at v=0 is where the line crosses it is the highest point of the flight
+    plt.axhline(0, color="red", linestyle="--", label="v=0 (highest point)")
+    plt.title("Change of the Rocket Velocity Over Time")
+    plt.xlabel("Time (s)")
+    plt.ylabel("Velocity (m/s)")
+    plt.grid(True)
+    plt.legend()
+    plt.savefig("plot2_line.png", dpi=150, bbox_inches="tight") #save figure
+    plt.show()
+
+#plot the density plot
+def plot_density(y):
+    #Density plot of the velocity values
+    plt.figure(figsize=(7,5))
+    sns.kdeplot(x=y, fill=True, color="purple", label="Velocity density")
+    plt.title("Distribution of the Rocket Velocity")
+    plt.xlabel("Velocity (m/s)")
+    plt.ylabel("Density")
+    plt.grid(True)
+    plt.legend()
+    plt.savefig("plot3_density.png", dpi=150, bbox_inches="tight")
+    plt.show()
+
+#save the results
+def save_results(x,y,y_pred,y_prediction):
+    #Write the measured and predicted velocities to a CSV file using open() and write()
+    #Write mode to create the file (or replace it if it already exists
+    with open("rocket_results.csv", "w") as file:
+        #Header row with the name and the unit of each column
+        file.write("time_s, measured_velocity_ms, linear_prediction_ms, polynomial_prediction_ms,"
+                   "linear_error_ms, polynomial_error_ms\n")
+        for i in range(len(y)):
+            t=x[i][0] #x is a column, so the time is the first element of each row
+            #error = measured velocity - predicted velocity
+            file.write(f"{t}, {y[i]:.4f}, {y_pred[i]:.4f}, {y_prediction[i]:.4f},"
+                       f"{y[i]-y_pred[i]:.4f},{y[i]-y_prediction[i]:.4f}\n")
+    print("\nResults saved in rocket_results.csv")
+
+
+
+
+#Polynomial regression
+def polynomial_regression(x,y,degree=2):
+    #This function creates a best fit curve to predict y
+    poly_features = PolynomialFeatures(degree=degree)
+    x_poly = poly_features.fit_transform(x)
+    model = LinearRegression()
+    model.fit(x_poly, y)
+    y_prediction = model.predict(x_poly)
+    #calculate r^2 value
+    r2 = r2_score(y,y_prediction)
+    #print r2
+    print(f"R^2: {r2:.3f}")
+    #predict velocity at same time as linear regression
+    predict_velocity = model.predict(poly_features.transform([[3]]))
+    print(f"3s -> {predict_velocity[0]:.2f} m/s")
+    return poly_features, y_prediction, r2, model
+
+#plot polynomial regression
+def plot_polynomial(x,y,y_prediction):
+    #polynomial curve added to the graph
+    plt.figure(figsize=(8,5))
+    plt.scatter(x,y, color="pink", s=15, label="Actual data") #for the data
+    plt.plot(x,y_prediction, color = "teal", label="Polynomial curve") #polynomial regression curve
+    plt.title("Velocity (m/s) as a function of time (s)")
+    plt.xlabel("Time (s)")
+    plt.ylabel("Velocity (m/s)")
+    plt.grid(True)
+    plt.legend()
+    plt.savefig("plot3_polynomial.png", dpi=150, bbox_inches="tight")
+    plt.show()
 
 
