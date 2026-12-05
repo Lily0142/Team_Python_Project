@@ -24,3 +24,5 @@ def plot_line(x,y):
     plt.title("Change of the Rocket Velocity Over Time")
     plt.xlabel("Time (s)")
     plt.ylabel("Velocity (m/s)")
+    plt.grid(True)
+    plt.legend()
