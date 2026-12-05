@@ -11,24 +11,23 @@ import matplotlib.pyplot as plt #scatter and line plots
 import seaborn as sns #density plot
 
 
-
-
 #Load the data
 def load_data():
+    #read the CSV file and return times (s) and velocities (m/s)
     #create empty lists
     times = []
     velocities = []
-    #try to open file
+    #try to open file and handle problems
     try:
         with open ("physics_data_rocket.csv", "r", newline="") as file:
 
-            """In the data set, there are two colomns: time(s) and Vy(m/s). Vy represents the vertical (y) componant of the velocity of the rocket"""
+            """In the data set, there are two columns: time(s) and Vy(m/s). Vy represents the vertical (y) component of the velocity of the rocket"""
             """The data does not need to be cleaned because it comes from an experiment I did in my first semester and there are no missing or invalid data and all values make sense"""
 
             reader = csv.reader(file)
-            next(reader) #skip the header
+            next(reader) #skip the header row
             for row in reader:
-                times.append(float(row[0])) #tramsform text to number
+                times.append(float(row[0])) #transform text to number
                 velocities.append(float(row[1]))
 
     #handle file if issues
@@ -37,11 +36,11 @@ def load_data():
         return None, None
 
     except IndexError:
-        print("Error: Index not found")
+        print("Error: Each row needs a time and a velocity")
         return None, None
 
     except ValueError:
-        print("Error: Invalid data")
+        print("Error: Invalid data (a value is not a number)")
         return None, None
 
 
