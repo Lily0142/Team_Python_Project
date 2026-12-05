@@ -96,16 +96,17 @@ def model_data(x, y):
 
 
 #Plot linear regression
-def plot_regression(x, y, y_pred):
+def plot_regression(x, y, y_pred, r2):
+    #plot the data and the linear regression line
     plt.figure(figsize=(7,5))
     plt.scatter(x, y, color = "purple", s=15, label="Actual Data")
-    plt.plot(x, y_pred, color="pink", label="Regression Line")
+    plt.plot(x, y_pred, color="pink", label=f"Regression Line (R2 = {r2:.3f})")
     plt.xlabel("Time (s)")
     plt.ylabel("Velocity (m/s)")
     plt.title("Linear Regression: Time vs Velocity")
     plt.grid(True)
     plt.legend()
-    plt.savefig("linear_regression.png")
+    plt.savefig("plot4_linear.png", dpi=150, bbox_inches="tight")
     plt.show()
 
 """
