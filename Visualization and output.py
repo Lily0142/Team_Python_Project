@@ -52,3 +52,7 @@ def save_results(x,y,y_pred,y_prediction):
                    "linear_error_ms, polynomial_error_ms\n")
         for i in range(len(y)):
             t=x[i][0] #x is a column, so the time is the first element of each row
+            #error = measured velocity - predicted velocity
+            file.write(f"{t}, {y[i]:.4f}, {y_pred[i]:.4f}, {y_prediction[i]:.4f},"
+                       f"{y[i]-y_pred[i]:.4f},{y[i]-y_prediction[i]:.4f}\n")
+    print("\nResults saved in rocket_results.csv")
