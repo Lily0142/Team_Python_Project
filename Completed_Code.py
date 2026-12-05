@@ -27,13 +27,13 @@ def load_data():
     try:
         with open ("physics_data_rocket.csv", "r", newline="") as file:
 
-            """In the data set, there are two colomns: time(s) and Vy(m/s). Vy represents the vertical (y) componant of the velocity of the rocket"""
+            """In the data set, there are two columns: time(s) and Vy(m/s). Vy represents the vertical (y) componant of the velocity of the rocket"""
             """The data does not need to be cleaned because it comes from an experiment I did in my first semester and there are no missing or invalid data and all values make sense"""
 
             reader = csv.reader(file)
             next(reader) #skip the header
             for row in reader:
-                times.append(float(row[0])) #tramsform text to number
+                times.append(float(row[0])) #transform text to number
                 velocities.append(float(row[1]))
 
     #handle file if issues
