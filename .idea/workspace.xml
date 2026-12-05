@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="fixing a few details">
+      <change beforePath="$PROJECT_DIR$/Completed_Code.py" beforeDir="false" afterPath="$PROJECT_DIR$/Completed_Code.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="lily-branch" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Lily0142&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Lily0142/Team_Python_Project&quot;,
+    &quot;accountId&quot;: &quot;a7f17b8d-2b4c-4580-a3ff-7e2293c92e54&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.000000003978559" />
+      <entry key="S10" value="1.0001542276592605" />
+      <entry key="S30" value="1.181796105777487" />
+      <entry key="S60" value="2.428983816742173" />
+      <entry key="M2" value="7.5504862863967555" />
+      <entry key="M5" value="28.17201160375375" />
+      <entry key="M10" value="64.57874923740957" />
+      <entry key="M15" value="94.12935640489962" />
+      <entry key="M30" value="145.63161952346573" />
+      <entry key="H1" value="185.23659249668634" />
+      <entry key="H2" value="210.04217795449716" />
+      <entry key="H4" value="223.9576951586219" />
+      <entry key="D1" value="236.41061101726015" />
+      <entry key="W1" value="238.62801518878553" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="9.9019480448245E-4" />
+      <entry key="MS500" value="0.2506941089752694" />
+      <entry key="S2" value="0.707597080163328" />
+      <entry key="S5" value="0.8707919686044777" />
+      <entry key="S10" value="0.9333165472357536" />
+      <entry key="S30" value="1.1589833796882518" />
+      <entry key="S60" value="2.4170649478220128" />
+      <entry key="M2" value="7.542076186682235" />
+      <entry key="M5" value="28.158906663539085" />
+      <entry key="M10" value="64.5591137643981" />
+      <entry key="M15" value="94.10881006279584" />
+      <entry key="M30" value="145.61489369065532" />
+      <entry key="H1" value="185.22578960538317" />
+      <entry key="H2" value="210.0360215676695" />
+      <entry key="H4" value="223.95440666921874" />
+      <entry key="D1" value="236.41003171184497" />
+      <entry key="W1" value="238.62793163856207" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3McyFn5tlhaI78cP9quS8NSZSe7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="" />
+      <created>1795664048476</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795664048476</updated>
+    </task>
+    <task id="LOCAL-00001" summary="try">
+      <option name="closed" value="true" />
+      <created>1795725234519</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795725234519</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Remove test (text)">
+      <option name="closed" value="true" />
+      <created>1796312767343</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796312767344</updated>
+    </task>
+    <task id="LOCAL-00003" summary="add function to loaad data">
+      <option name="closed" value="true" />
+      <created>1796313629048</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796313629048</updated>
+    </task>
+    <task id="LOCAL-00004" summary="create function to open data and create empty lists">
+      <option name="closed" value="true" />
+      <created>1796313989696</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796313989696</updated>
+    </task>
+    <task id="LOCAL-00005" summary="create function to open data and create empty lists">
+      <option name="closed" value="true" />
+      <created>1796314039935</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314039935</updated>
+    </task>
+    <task id="LOCAL-00006" summary="add import">
+      <option name="closed" value="true" />
+      <created>1796314207541</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314207541</updated>
+    </task>
+    <task id="LOCAL-00007" summary="skip header, transfrom text to number andd times and velocities to empy list">
+      <option name="closed" value="true" />
+      <created>1796314372452</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314372452</updated>
+    </task>
+    <task id="LOCAL-00008" summary="handle the file if issues">
+      <option name="closed" value="true" />
+      <created>1796314454566</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314454566</updated>
+    </task>
+    <task id="LOCAL-00009" summary="create function to process the data">
+      <option name="closed" value="true" />
+      <created>1796314510230</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314510230</updated>
+    </task>
+    <task id="LOCAL-00010" summary="create function to model data, find best fit line equation, intercept, predict velocities">
+      <option name="closed" value="true" />
+      <created>1796314804181</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314804181</updated>
+    </task>
+    <task id="LOCAL-00011" summary="test prediction of velocity">
+      <option name="closed" value="true" />
+      <created>1796314831609</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314831609</updated>
+    </task>
+    <task id="LOCAL-00012" summary="predict velocities">
+      <option name="closed" value="true" />
+      <created>1796314980962</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796314980962</updated>
+    </task>
+    <task id="LOCAL-00013" summary="add R2 and print it">
+      <option name="closed" value="true" />
+      <created>1796315005832</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796315005832</updated>
+    </task>
+    <task id="LOCAL-00014" summary="mistake, wrote .pylot instead of .pyplot">
+      <option name="closed" value="true" />
+      <created>1796348570718</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1796348570718</updated>
+    </task>
+    <task id="LOCAL-00015" summary="add plt to because I need it for my scatter plot and linear regression code">
+      <option name="closed" value="true" />
+      <created>1796353234132</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1796353234137</updated>
+    </task>
+    <task id="LOCAL-00016" summary="wrong indent. Except should be lined with try">
+      <option name="closed" value="true" />
+      <created>1796353353272</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1796353353272</updated>
+    </task>
+    <task id="LOCAL-00017" summary="spelling mistake; print, not pritn">
+      <option name="closed" value="true" />
+      <created>1796353393388</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1796353393388</updated>
+    </task>
+    <task id="LOCAL-00018" summary="using 2 sec instead of 5 because 2sec is inside our set of data so we can better compare the models (poly vs linear)">
+      <option name="closed" value="true" />
+      <created>1796432758723</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1796432758723</updated>
+    </task>
+    <task id="LOCAL-00019" summary="adding comments">
+      <option name="closed" value="true" />
+      <created>1796446397457</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1796446397457</updated>
+    </task>
+    <task id="LOCAL-00020" summary="checking for suspicious values (negative time or an impossible velocity)">
+      <option name="closed" value="true" />
+      <created>1796446605564</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1796446605564</updated>
+    </task>
+    <task id="LOCAL-00021" summary="numerical summary of the velocity">
+      <option name="closed" value="true" />
+      <created>1796446735228</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1796446735228</updated>
+    </task>
+    <task id="LOCAL-00022" summary="fixing code for Polynomial regression">
+      <option name="closed" value="true" />
+      <created>1796447614426</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1796447614426</updated>
+    </task>
+    <task id="LOCAL-00023" summary="adding r2 on linear regression graph and saving figure properly">
+      <option name="closed" value="true" />
+      <created>1796447956905</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1796447956905</updated>
+    </task>
+    <task id="LOCAL-00024" summary="fixing a few details">
+      <option name="closed" value="true" />
+      <created>1796448173659</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1796448173659</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="2deec278-89c7-4c3a-abbd-7a283d1105f7" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="2deec278-89c7-4c3a-abbd-7a283d1105f7">
+          <value>
+            <State />
+          </value>
+        </entry>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="Lily" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="try" />
+    <MESSAGE value="Remove test (text)" />
+    <MESSAGE value="add function to loaad data" />
+    <MESSAGE value="create function to open data and create empty lists" />
+    <MESSAGE value="add import" />
+    <MESSAGE value="add comment: explain the data and why don't need to clean" />
+    <MESSAGE value="skip header, transfrom text to number andd times and velocities to empy list" />
+    <MESSAGE value="handle the file if issues" />
+    <MESSAGE value="create function to process the data" />
+    <MESSAGE value="create function to model data, find best fit line equation, intercept, predict velocities" />
+    <MESSAGE value="test prediction of velocity" />
+    <MESSAGE value="predict velocities" />
+    <MESSAGE value="add R2 and print it" />
+    <MESSAGE value="mistake, wrote .pylot instead of .pyplot" />
+    <MESSAGE value="add plt to because I need it for my scatter plot and linear regression code" />
+    <MESSAGE value="wrong indent. Except should be lined with try" />
+    <MESSAGE value="spelling mistake; print, not pritn" />
+    <MESSAGE value="using 2 sec instead of 5 because 2sec is inside our set of data so we can better compare the models (poly vs linear)" />
+    <MESSAGE value="add name of authors (@)" />
+    <MESSAGE value="adding comments" />
+    <MESSAGE value="checking for suspicious values (negative time or an impossible velocity)" />
+    <MESSAGE value="numerical summary of the velocity" />
+    <MESSAGE value="fixing code for Polynomial regression" />
+    <MESSAGE value="adding r2 on linear regression graph and saving figure properly" />
+    <MESSAGE value="fixing a few details" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixing a few details" />
+  </component>
+</project>

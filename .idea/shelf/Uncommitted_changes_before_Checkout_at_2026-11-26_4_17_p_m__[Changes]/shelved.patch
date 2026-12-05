@@ -1,0 +1,11 @@
+Index: main.py
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>print(\"hello\")
+===================================================================
+diff --git a/main.py b/main.py
+--- a/main.py	(revision 8fd89c60b71dfec1227124f224414973d4b95a63)
++++ b/main.py	(date 1795727704456)
+@@ -1,1 +1,0 @@
+-print("hello")
+\ No newline at end of file
