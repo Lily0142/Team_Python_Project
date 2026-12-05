@@ -37,3 +37,7 @@ def plot_density(y):
     plt.title("Distribution of the Rocket Velocity")
     plt.xlabel("Velocity (m/s)")
     plt.ylabel("Density")
+    plt.grid(True)
+    plt.legend()
+    plt.savefig("plot3_density.png", dpi=150, bbox_inches="tight")
+    plt.show()
