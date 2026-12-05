@@ -51,7 +51,7 @@ def process_data(times, velocities):
     #check for suspicious values (negative time or an impossible velocity)
     problems=0
     for i in range(len(times)):
-        if times[i] < or abs(velocities[i]) > 1000:
+        if times[i] < 0 or abs(velocities[i]) > 1000:
             problems += 1
     print("Suspicious values found:", problems)
 
@@ -60,6 +60,13 @@ def process_data(times, velocities):
     velocity = np.array(velocities)
     x = time.reshape(-1, 1)
     y = velocity
+
+    #numerical summary of the velocity
+    print("\nVelocity summary")
+    print("Observations used:", len(y))
+    print("Minimum:", round(y.min(), 2), "m/s")
+    print("Maximum:", round(y.max(), 2), "m/s")
+    print("Mean:", round(y.mean(), 2), "m/s")
 
     return x, y
 
