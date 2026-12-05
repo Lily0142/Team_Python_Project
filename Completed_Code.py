@@ -9,7 +9,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 #linear regression
 from sklearn.linear_model import LinearRegression
-from sklearning.preprocessing import PolynomialFeatures #required for polynomial regression
+from sklearn.preprocessing import PolynomialFeatures #required for polynomial regression
 #to measure how well our model fits
 from sklearn.linear_model import r2_score
 import matplotlib.pyplot as plt #scatter and line plots
