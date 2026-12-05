@@ -11,3 +11,5 @@ def plot_data(x, y):
     plt.ylabel("Velocity (m/s)")
     plt.grid(True)
     plt.legend()
+    plt.savefig("plot1_scatter.png", dpi=150, bbox_inches="tight") #save figure
+    plt.show()
