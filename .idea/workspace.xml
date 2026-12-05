@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="fixing code for Polynomial regression">
+    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="fixing a few details">
       <change beforePath="$PROJECT_DIR$/Completed_Code.py" beforeDir="false" afterPath="$PROJECT_DIR$/Completed_Code.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -41,23 +41,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000008302316827" />
-      <entry key="MS500" value="1.1039019046423821" />
-      <entry key="S2" value="2.2975545680376643" />
-      <entry key="S5" value="4.006491921762144" />
-      <entry key="S10" value="5.620397317513106" />
-      <entry key="S30" value="8.721426865191171" />
-      <entry key="S60" value="11.804245586015854" />
-      <entry key="M2" value="16.640849402077052" />
-      <entry key="M5" value="35.78694549782635" />
-      <entry key="M10" value="71.60464034523699" />
-      <entry key="M15" value="98.33857138178733" />
-      <entry key="M30" value="141.12427493547992" />
-      <entry key="H1" value="171.72318937611237" />
-      <entry key="H2" value="190.12685184376892" />
-      <entry key="H4" value="200.23361693108475" />
-      <entry key="D1" value="209.1578800085964" />
-      <entry key="W1" value="210.73564541837797" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.000000003978559" />
+      <entry key="S10" value="1.0001542276592605" />
+      <entry key="S30" value="1.181796105777487" />
+      <entry key="S60" value="2.428983816742173" />
+      <entry key="M2" value="7.5504862863967555" />
+      <entry key="M5" value="28.17201160375375" />
+      <entry key="M10" value="64.57874923740957" />
+      <entry key="M15" value="94.12935640489962" />
+      <entry key="M30" value="145.63161952346573" />
+      <entry key="H1" value="185.23659249668634" />
+      <entry key="H2" value="210.04217795449716" />
+      <entry key="H4" value="223.9576951586219" />
+      <entry key="D1" value="236.41061101726015" />
+      <entry key="W1" value="238.62801518878553" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -79,23 +79,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9395229455734231" />
-      <entry key="MS500" value="1.035922121094981" />
-      <entry key="S2" value="1.9668085821173997" />
-      <entry key="S5" value="3.7110732507897777" />
-      <entry key="S10" value="5.420601273104743" />
-      <entry key="S30" value="8.638694524209768" />
-      <entry key="S60" value="11.760052507700387" />
-      <entry key="M2" value="16.614228097304597" />
-      <entry key="M5" value="35.75969693302146" />
-      <entry key="M10" value="71.57526315675833" />
-      <entry key="M15" value="98.31163895540762" />
-      <entry key="M30" value="141.10521470654757" />
-      <entry key="H1" value="171.71173657503746" />
-      <entry key="H2" value="190.12055941995771" />
-      <entry key="H4" value="200.23031699800842" />
-      <entry key="D1" value="209.1573075518795" />
-      <entry key="W1" value="210.7355630734606" />
+      <entry key="MS100" value="9.9019480448245E-4" />
+      <entry key="MS500" value="0.2506941089752694" />
+      <entry key="S2" value="0.707597080163328" />
+      <entry key="S5" value="0.8707919686044777" />
+      <entry key="S10" value="0.9333165472357536" />
+      <entry key="S30" value="1.1589833796882518" />
+      <entry key="S60" value="2.4170649478220128" />
+      <entry key="M2" value="7.542076186682235" />
+      <entry key="M5" value="28.158906663539085" />
+      <entry key="M10" value="64.5591137643981" />
+      <entry key="M15" value="94.10881006279584" />
+      <entry key="M30" value="145.61489369065532" />
+      <entry key="H1" value="185.22578960538317" />
+      <entry key="H2" value="210.0360215676695" />
+      <entry key="H4" value="223.95440666921874" />
+      <entry key="D1" value="236.41003171184497" />
+      <entry key="W1" value="238.62793163856207" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -315,7 +315,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796447614426</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="adding r2 on linear regression graph and saving figure properly">
+      <option name="closed" value="true" />
+      <created>1796447956905</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1796447956905</updated>
+    </task>
+    <task id="LOCAL-00024" summary="fixing a few details">
+      <option name="closed" value="true" />
+      <created>1796448173659</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1796448173659</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -378,6 +394,8 @@
     <MESSAGE value="checking for suspicious values (negative time or an impossible velocity)" />
     <MESSAGE value="numerical summary of the velocity" />
     <MESSAGE value="fixing code for Polynomial regression" />
-    <option name="LAST_COMMIT_MESSAGE" value="fixing code for Polynomial regression" />
+    <MESSAGE value="adding r2 on linear regression graph and saving figure properly" />
+    <MESSAGE value="fixing a few details" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixing a few details" />
   </component>
 </project>

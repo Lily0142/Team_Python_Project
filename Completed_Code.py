@@ -83,7 +83,7 @@ def model_data(x, y):
 
     #predict the velocity for 2 sec (test model)
     new_velocity = model.predict([[2]])
-    print(f"2s -> {new_velocity} m/s")
+    print(f"2s -> {new_velocity[0]:.2f} m/s")
 
     #Calculate predicted velocities
     y_pred = model.predict(x)
@@ -167,8 +167,8 @@ def save_results(x,y,y_pred,y_prediction):
     #Write mode to create the file (or replace it if it already exists
     with open("rocket_results.csv", "w") as file:
         #Header row with the name and the unit of each column
-        file.write("time_s, measured_velocity_ms, linear_prediction_ms, polynomial_prediction_ms,"
-                   "linear_error_ms, polynomial_error_ms\n")
+        file.write("time_s,measured_velocity_ms,linear_prediction_ms,polynomial_prediction_ms,"
+                   "linear_error_ms,polynomial_error_ms\n")
         for i in range(len(y)):
             t=x[i][0] #x is a column, so the time is the first element of each row
             #error = measured velocity - predicted velocity
@@ -188,7 +188,7 @@ def polynomial_regression(x,y,degree=2):
     r2 = r2_score(y,y_prediction) #calculate r^2 value
 
     #print the equation and R2
-    print(f"v={model.coef_[2]:.2f}*t^2 {model.coef_[1]: +.2f} * t {model.intercept_:+.2f}")
+    print(f"v={model.coef_[2]:.2f}*t^2 {model.coef_[1]:+.2f} * t {model.intercept_:+.2f}")
     print(f"R2: {r2:.3f}")
 
     #predict velocity at same time as linear regression
@@ -203,7 +203,7 @@ def plot_polynomial(x,y,y_pred, y_prediction, r2_linear, r2_poly):
     plt.figure(figsize=(8,5))
     plt.scatter(x,y, color="pink", s=15, label="Actual data") #for the data
     plt.plot(x,y_pred, color="orange", linestyle="--", label=f"Linear model (R2 = {r2_linear:.3f})")
-    plt.plot(x,y_prediction, color = "teal", label="Polynomial model (R2 = {r2_poly:.3f})") #polynomial regression curve
+    plt.plot(x,y_prediction, color = "teal", label=f"Polynomial model (R2 = {r2_poly:.3f})") #polynomial regression curve
     plt.title("Velocity (m/s) as a function of time (s)")
     plt.xlabel("Time (s)")
     plt.ylabel("Velocity (m/s)")
