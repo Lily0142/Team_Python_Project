@@ -234,7 +234,7 @@ def main():
     plot_regression(x,y,y_pred, r2_linear)
 
     #Call back to polynomial regression and plot prediction curve
-    print("\nPolynomial regression (degree = 2") #title
+    print("\nPolynomial regression (degree = 2)") #title
     poly_features, y_prediction, r2_poly, poly_model = polynomial_regression(x,y,2)
     plot_polynomial(x,y,y_pred, y_prediction, r2_linear, r2_poly)
 
