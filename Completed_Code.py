@@ -211,3 +211,11 @@ def plot_polynomial(x,y,y_pred, y_prediction, r2_linear, r2_poly):
     plt.legend()
     plt.savefig("plot5_polynomial.png", dpi=150, bbox_inches="tight")
     plt.show()
+
+#main function to call back other functions in the right order
+def main():
+    #loading the data from csv file
+    times, velocities = load_data()
+    #if file does not load
+    if times is None or velocities is None:
+        return
