@@ -1,15 +1,17 @@
-#@Lily Adams
+#@Lily Adams, Kira St-Gelais, Melanie Kababejian
+"""Rocket Project Analysis"""
 
 #to read csv file
 import csv
 #arrays for scikit-learn
 import numpy as np
 #scatter plot and line plots
-import matplotlib.pylot
+import matplotlib.pyplot as plt
 #linear regression
 from sklearn.linear_model import LinearRegression
 #to measure how well our model fits
 from sklearn.linear_model import r2_score
+
 
 #Load the data
 def load_data():
@@ -24,25 +26,27 @@ def load_data():
             """The data does not need to be cleaned because it comes from an experiment I did in my first semester and there are no missing or invalid data and all values make sense"""
 
             reader = csv.reader(file)
-            next(reaader) #skip the header
+            next(reader) #skip the header
             for row in reader:
                 times.append(float(row[0])) #tramsform text to number
                 velocities.append(float(row[1]))
 
-        #handle file if issues
-        except FileNotFoundError:
-            pritn("Error: File not found")
-            return None, None
+    #handle file if issues
+    except FileNotFoundError:
+        print("Error: File not found")
+        return None, None
 
-        except IndexError:
-            print("Error: Index not found")
-            return None, None
+    except IndexError:
+        print("Error: Index not found")
+        return None, None
 
-        except ValueError:
-            print("Error: Invalid data")
-            return None, None
+    except ValueError:
+        print("Error: Invalid data")
+        return None, None
 
-        return times, velocities
+
+    return times, velocities
+
 
 
 #process the data (graphs/plots)
@@ -55,8 +59,7 @@ def process_data(times, velocities):
     y = velocity
     return x, y
 
-
-#linear regression
+# linear regression
 def model_data(x, y):
 
     model = LinearRegression()
@@ -67,22 +70,25 @@ def model_data(x, y):
     print(f"Slope: {m:.3f} m/s**2")
     print(f"Intercept: {b:.3f}m/s")
 
-    #predict the velocity for 5 sec (test model)
-    new_velocity = model.predict([[5]])
-    print(f"5s -> {new_velocity} m/s")
+    #predict the velocity for 2 sec (test model)
+    new_velocity = model.predict([[2]])
+    print(f"2s -> {new_velocity} m/s")
+
 
     #Calculate predicted velocities
-    y_pred = model_predict(X)
+    y_pred = model.predict(x)
+
     #print R2
     r2 = r2_score(y, y_pred)
     print(f"R^2: {r2:.3f}")
 
     return model, y_pred, r2
 
+
 #Plot linear regression
 def plot_regression(x, y, y_pred):
     plt.figure(figsize=(7,5))
-    plt.scatter(x, y, color = "purple, s=15, label="Actual Data")
+    plt.scatter(x, y, color = "purple", s=15, label="Actual Data")
     plt.plot(x, y_pred, color="pink", label="Regression Line")
     plt.xlabel("Time (s)")
     plt.ylabel("Velocity (m/s)")
