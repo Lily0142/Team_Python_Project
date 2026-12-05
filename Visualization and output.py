@@ -9,3 +9,5 @@ def plot_data(x, y):
     plt.title("Rocket Velocity vs Time")
     plt.xlabel("Time (s)")
     plt.ylabel("Velocity (m/s)")
+    plt.grid(True)
+    plt.legend()
