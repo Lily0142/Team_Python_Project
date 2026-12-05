@@ -21,3 +21,6 @@ def plot_line(x,y):
     plt.plot(x,y,color="teal", label="Measured velocity")
     #horizontal line at v=0 is where the line crosses it is the highest point of the flight
     plt.axhline(0, color="red", linestyle="--", label="v=0 (highest point)")
+    plt.title("Change of the Rocket Velocity Over Time")
+    plt.xlabel("Time (s)")
+    plt.ylabel("Velocity (m/s)")
