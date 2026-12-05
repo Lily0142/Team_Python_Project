@@ -11,6 +11,8 @@ import matplotlib.pyplot as plt
 from sklearn.linear_model import LinearRegression
 #to measure how well our model fits
 from sklearn.linear_model import r2_score
+import matplotlib.pyplot as plt #scatter and line plots
+import seaborn as sns #density plot
 
 
 #Load the data
