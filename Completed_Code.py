@@ -227,3 +227,18 @@ def main():
     #display line and density plot
     plot_line(x,y)
     plot_density(y)
+
+    #call back to linear regression and plot prediction line
+    print("\n Linear regression") #title
+    model, y_pred, r2_linear = model_data(x,y)
+    plot_regression(x,y,y_pred)
+
+    #Call back to polynomial regression and plot prediction curve
+    print("\n Polynomial regression (degree = 2")#title
+    poly_features, y_prediction, r2, model = polynomial_regression(x,y,2)
+    plot_polynomial(x,y,y_prediction)
+
+    #Save results in csv file
+    save_results(x,y,y_pred,y_prediction)
+
+main()
