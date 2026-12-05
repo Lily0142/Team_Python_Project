@@ -219,3 +219,11 @@ def main():
     #if file does not load
     if times is None or velocities is None:
         return
+
+    #process the data
+    x,y = process_data(times, velocities)
+    #display a scatter plot of the data
+    plot_data(x,y)
+    #display line and density plot
+    plot_line(x,y)
+    plot_density(y)
