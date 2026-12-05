@@ -33,3 +33,7 @@ def plot_line(x,y):
 def plot_density(y):
     #Density plot of the velocity values
     plt.figure(figsize=(7,5))
+    sns.kdeplot(x=y, fill=True, color="purple", label="Velocity density")
+    plt.title("Distribution of the Rocket Velocity")
+    plt.xlabel("Velocity (m/s)")
+    plt.ylabel("Density")
