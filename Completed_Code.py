@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 from sklearn.linear_model import LinearRegression
 from sklearn.preprocessing import PolynomialFeatures #required for polynomial regression
 #to measure how well our model fits
-from sklearn.linear_model import r2_score
+from sklearn.metrics import r2_score
 import matplotlib.pyplot as plt #scatter and line plots
 import seaborn as sns #density plot
 
