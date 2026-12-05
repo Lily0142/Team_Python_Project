@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="add plt to because I need it for my scatter plot and linear regression code">
+    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="add name of authors (@)">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lily_python.py" beforeDir="false" afterPath="$PROJECT_DIR$/lily_python.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -196,7 +197,31 @@
       <option name="project" value="LOCAL" />
       <updated>1796353234137</updated>
     </task>
-    <option name="localTasksCounter" value="16" />
+    <task id="LOCAL-00016" summary="wrong indent. Except should be lined with try">
+      <option name="closed" value="true" />
+      <created>1796353353272</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1796353353272</updated>
+    </task>
+    <task id="LOCAL-00017" summary="spelling mistake; print, not pritn">
+      <option name="closed" value="true" />
+      <created>1796353393388</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1796353393388</updated>
+    </task>
+    <task id="LOCAL-00018" summary="using 2 sec instead of 5 because 2sec is inside our set of data so we can better compare the models (poly vs linear)">
+      <option name="closed" value="true" />
+      <created>1796432758723</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1796432758723</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -251,17 +276,10 @@
     <MESSAGE value="add R2 and print it" />
     <MESSAGE value="mistake, wrote .pylot instead of .pyplot" />
     <MESSAGE value="add plt to because I need it for my scatter plot and linear regression code" />
-    <option name="LAST_COMMIT_MESSAGE" value="add plt to because I need it for my scatter plot and linear regression code" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/lily_python.py</url>
-          <line>15</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
+    <MESSAGE value="wrong indent. Except should be lined with try" />
+    <MESSAGE value="spelling mistake; print, not pritn" />
+    <MESSAGE value="using 2 sec instead of 5 because 2sec is inside our set of data so we can better compare the models (poly vs linear)" />
+    <MESSAGE value="add name of authors (@)" />
+    <option name="LAST_COMMIT_MESSAGE" value="add name of authors (@)" />
   </component>
 </project>

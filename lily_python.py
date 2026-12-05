@@ -1,4 +1,5 @@
-#@Lily Adams
+#@Lily Adams, Kira St-Gelais, Melanie Kababejian
+"""Rocket Project Analysis"""
 
 #to read csv file
 import csv
