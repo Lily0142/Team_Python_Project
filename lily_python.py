@@ -69,9 +69,9 @@ def model_data(x, y):
     print(f"Slope: {m:.3f} m/s**2")
     print(f"Intercept: {b:.3f}m/s")
 
-    #predict the velocity for 5 sec (test model)
-    new_velocity = model.predict([[5]])
-    print(f"5s -> {new_velocity} m/s")
+    #predict the velocity for 2 sec (test model)
+    new_velocity = model.predict([[2]])
+    print(f"2s -> {new_velocity} m/s")
 
 
     #Calculate predicted velocities
