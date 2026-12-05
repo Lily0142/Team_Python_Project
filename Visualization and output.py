@@ -17,4 +17,7 @@ def plot_data(x, y):
 #plot the line plot
 def plot_line(x,y):
     #Line plot of the measured velocity to show how it changes over time
-    plt.figure(figsize=(7,5))plt.figure(figsize=(8,5))
+    plt.figure(figsize=(8,5))
+    plt.plot(x,y,color="teal", label="Measured velocity")
+    #horizontal line at v=0 is where the line crosses it is the highest point of the flight
+    plt.axhline(0, color="red", linestyle="--", label="v=0 (highest point)")
