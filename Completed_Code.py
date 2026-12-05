@@ -70,12 +70,12 @@ def process_data(times, velocities):
 
     return x, y
 
-# linear regression
+#linear regression
 def model_data(x, y):
-
+    #fit a linear regression model and return the model, predicted velocities and R2
     model = LinearRegression()
     model.fit(x, y)
-    m = model.coef_[0] #slope
+    m = model.coef_[0] #slope (average acceleration)
     b=model.intercept_ #intercept
     #print the slope and intercept
     print(f"Slope: {m:.3f} m/s**2")
@@ -84,7 +84,6 @@ def model_data(x, y):
     #predict the velocity for 2 sec (test model)
     new_velocity = model.predict([[2]])
     print(f"2s -> {new_velocity} m/s")
-
 
     #Calculate predicted velocities
     y_pred = model.predict(x)
@@ -177,8 +176,6 @@ def save_results(x,y,y_pred,y_prediction):
     print("\nResults saved in rocket_results.csv")
 
 
-
-
 #Polynomial regression
 def polynomial_regression(x,y,degree=2):
     #This function creates a best fit curve to predict y
@@ -187,27 +184,28 @@ def polynomial_regression(x,y,degree=2):
     model = LinearRegression()
     model.fit(x_poly, y)
     y_prediction = model.predict(x_poly)
-    #calculate r^2 value
-    r2 = r2_score(y,y_prediction)
-    #print r2
-    print(f"R^2: {r2:.3f}")
+    r2 = r2_score(y,y_prediction) #calculate r^2 value
+
+    #print the equation and R2
+    print(f"v={model.coef_[2]:.2f}*t^2 {model.coef_[1]: +.2f} * t {model.intercept_:+.2f}")
+    print(f"R2: {r2:.3f}")
+
     #predict velocity at same time as linear regression
-    predict_velocity = model.predict(poly_features.transform([[3]]))
-    print(f"3s -> {predict_velocity[0]:.2f} m/s")
+    new_velocity = model.predict(poly_features.transform([[2]]))
+    print(f"2s -> {new_velocity[0]:.2f} m/s")
     return poly_features, y_prediction, r2, model
 
 #plot polynomial regression
-def plot_polynomial(x,y,y_prediction):
+def plot_polynomial(x,y,y_pred, y_prediction, r2_linear, r2_poly):
     #polynomial curve added to the graph
     plt.figure(figsize=(8,5))
     plt.scatter(x,y, color="pink", s=15, label="Actual data") #for the data
-    plt.plot(x,y_prediction, color = "teal", label="Polynomial curve") #polynomial regression curve
+    plt.plot(x,y_pred, color="orange", linestyle="--", label=f"Linear model (R2 = {r2_linear:.3f})")
+    plt.plot(x,y_prediction, color = "teal", label="Polynomial model (R2 = {r2_poly:.3f})") #polynomial regression curve
     plt.title("Velocity (m/s) as a function of time (s)")
     plt.xlabel("Time (s)")
     plt.ylabel("Velocity (m/s)")
     plt.grid(True)
     plt.legend()
-    plt.savefig("plot3_polynomial.png", dpi=150, bbox_inches="tight")
+    plt.savefig("plot5_polynomial.png", dpi=150, bbox_inches="tight")
     plt.show()
-
-

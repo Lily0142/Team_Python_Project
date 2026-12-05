@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="add name of authors (@)">
+    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="numerical summary of the velocity">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Completed_Code.py" beforeDir="false" afterPath="$PROJECT_DIR$/Completed_Code.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -41,23 +42,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0342038183693694" />
-      <entry key="MS500" value="1.6708753818547812" />
-      <entry key="S2" value="3.5687823373283534" />
-      <entry key="S5" value="5.762314186316142" />
-      <entry key="S10" value="8.268862160649174" />
-      <entry key="S30" value="13.59152435283801" />
-      <entry key="S60" value="19.082667247273715" />
-      <entry key="M2" value="25.56803411537103" />
-      <entry key="M5" value="32.88708688086453" />
-      <entry key="M10" value="36.47890545221461" />
-      <entry key="M15" value="37.867461018301015" />
-      <entry key="M30" value="39.37002184961193" />
-      <entry key="H1" value="40.16817230172859" />
-      <entry key="H2" value="40.57975560433587" />
-      <entry key="H4" value="40.788779593818376" />
-      <entry key="D1" value="40.96464272630838" />
-      <entry key="W1" value="40.9949451749184" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000002372110686" />
+      <entry key="S5" value="1.0042772789176844" />
+      <entry key="S10" value="1.146677235075498" />
+      <entry key="S30" value="3.7264497602561466" />
+      <entry key="S60" value="8.524400949574943" />
+      <entry key="M2" value="17.28423764694414" />
+      <entry key="M5" value="45.81959541742512" />
+      <entry key="M10" value="83.92903930762543" />
+      <entry key="M15" value="107.27131919644258" />
+      <entry key="M30" value="140.14496498703036" />
+      <entry key="H1" value="161.47065759018705" />
+      <entry key="H2" value="173.65729294730502" />
+      <entry key="H4" value="180.17695924027527" />
+      <entry key="D1" value="185.84111903041145" />
+      <entry key="W1" value="186.83390540542123" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -79,23 +80,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9784163850689491" />
-      <entry key="MS500" value="1.652238902561648" />
-      <entry key="S2" value="3.5581333506794173" />
-      <entry key="S5" value="5.755260642421345" />
-      <entry key="S10" value="8.263709291527189" />
-      <entry key="S30" value="13.58860641007233" />
-      <entry key="S60" value="19.080675404971117" />
-      <entry key="M2" value="25.56675963517152" />
-      <entry key="M5" value="32.88645926752855" />
-      <entry key="M10" value="36.47856300138633" />
-      <entry key="M15" value="37.867225295221175" />
-      <entry key="M30" value="39.36989995136539" />
-      <entry key="H1" value="40.16811027530691" />
-      <entry key="H2" value="40.57972431259113" />
-      <entry key="H4" value="40.78876387711458" />
-      <entry key="D1" value="40.964640096916085" />
-      <entry key="W1" value="40.99494479904611" />
+      <entry key="MS100" value="0.9330329915368074" />
+      <entry key="MS500" value="0.9862327044933592" />
+      <entry key="S2" value="0.9965404554090914" />
+      <entry key="S5" value="1.0024743188621148" />
+      <entry key="S10" value="1.139777288246243" />
+      <entry key="S30" value="3.6928115088630964" />
+      <entry key="S60" value="8.47690353107355" />
+      <entry key="M2" value="17.232771993427598" />
+      <entry key="M5" value="45.76928682004299" />
+      <entry key="M10" value="83.88770943657227" />
+      <entry key="M15" value="107.2377672012134" />
+      <entry key="M30" value="140.12419887679317" />
+      <entry key="H1" value="161.4590347806158" />
+      <entry key="H2" value="173.65113511838328" />
+      <entry key="H4" value="180.17378870553173" />
+      <entry key="D1" value="185.84057743441838" />
+      <entry key="W1" value="186.83382770593892" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -283,7 +284,31 @@
       <option name="project" value="LOCAL" />
       <updated>1796432758723</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="adding comments">
+      <option name="closed" value="true" />
+      <created>1796446397457</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1796446397457</updated>
+    </task>
+    <task id="LOCAL-00020" summary="checking for suspicious values (negative time or an impossible velocity)">
+      <option name="closed" value="true" />
+      <created>1796446605564</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1796446605564</updated>
+    </task>
+    <task id="LOCAL-00021" summary="numerical summary of the velocity">
+      <option name="closed" value="true" />
+      <created>1796446735228</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1796446735228</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -342,6 +367,9 @@
     <MESSAGE value="spelling mistake; print, not pritn" />
     <MESSAGE value="using 2 sec instead of 5 because 2sec is inside our set of data so we can better compare the models (poly vs linear)" />
     <MESSAGE value="add name of authors (@)" />
-    <option name="LAST_COMMIT_MESSAGE" value="add name of authors (@)" />
+    <MESSAGE value="adding comments" />
+    <MESSAGE value="checking for suspicious values (negative time or an impossible velocity)" />
+    <MESSAGE value="numerical summary of the velocity" />
+    <option name="LAST_COMMIT_MESSAGE" value="numerical summary of the velocity" />
   </component>
 </project>
