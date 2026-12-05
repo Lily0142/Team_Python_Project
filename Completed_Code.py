@@ -43,19 +43,24 @@ def load_data():
         print("Error: Invalid data (a value is not a number)")
         return None, None
 
-
     return times, velocities
 
-
-
-#process the data (graphs/plots)
+#process the data
 def process_data(times, velocities):
+    #check the data and return x (times as a column) and y (velocities)
+    #check for suspicious values (negative time or an impossible velocity)
+    problems=0
+    for i in range(len(times)):
+        if times[i] < or abs(velocities[i]) > 1000:
+            problems += 1
+    print("Suspicious values found:", problems)
 
     #array and reshape
     time = np.array(times)
     velocity = np.array(velocities)
     x = time.reshape(-1, 1)
     y = velocity
+
     return x, y
 
 # linear regression

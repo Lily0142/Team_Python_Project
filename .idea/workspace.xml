@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="add name of authors (@)">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Completed_Code.py" beforeDir="false" afterPath="$PROJECT_DIR$/Completed_Code.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,6 +39,65 @@
     &quot;accountId&quot;: &quot;a7f17b8d-2b4c-4580-a3ff-7e2293c92e54&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0342038183693694" />
+      <entry key="MS500" value="1.6708753818547812" />
+      <entry key="S2" value="3.5687823373283534" />
+      <entry key="S5" value="5.762314186316142" />
+      <entry key="S10" value="8.268862160649174" />
+      <entry key="S30" value="13.59152435283801" />
+      <entry key="S60" value="19.082667247273715" />
+      <entry key="M2" value="25.56803411537103" />
+      <entry key="M5" value="32.88708688086453" />
+      <entry key="M10" value="36.47890545221461" />
+      <entry key="M15" value="37.867461018301015" />
+      <entry key="M30" value="39.37002184961193" />
+      <entry key="H1" value="40.16817230172859" />
+      <entry key="H2" value="40.57975560433587" />
+      <entry key="H4" value="40.788779593818376" />
+      <entry key="D1" value="40.96464272630838" />
+      <entry key="W1" value="40.9949451749184" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9784163850689491" />
+      <entry key="MS500" value="1.652238902561648" />
+      <entry key="S2" value="3.5581333506794173" />
+      <entry key="S5" value="5.755260642421345" />
+      <entry key="S10" value="8.263709291527189" />
+      <entry key="S30" value="13.58860641007233" />
+      <entry key="S60" value="19.080675404971117" />
+      <entry key="M2" value="25.56675963517152" />
+      <entry key="M5" value="32.88645926752855" />
+      <entry key="M10" value="36.47856300138633" />
+      <entry key="M15" value="37.867225295221175" />
+      <entry key="M30" value="39.36989995136539" />
+      <entry key="H1" value="40.16811027530691" />
+      <entry key="H2" value="40.57972431259113" />
+      <entry key="H4" value="40.78876387711458" />
+      <entry key="D1" value="40.964640096916085" />
+      <entry key="W1" value="40.99494479904611" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0,
   &quot;fromUser&quot;: false
