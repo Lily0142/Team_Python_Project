@@ -13,3 +13,8 @@ def plot_data(x, y):
     plt.legend()
     plt.savefig("plot1_scatter.png", dpi=150, bbox_inches="tight") #save figure
     plt.show()
+
+#plot the line plot
+def plot_line(x,y):
+    #Line plot of the measured velocity to show how it changes over time
+    plt.figure(figsize=(7,5))plt.figure(figsize=(8,5))
