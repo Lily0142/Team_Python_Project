@@ -21,8 +21,8 @@ def load_data():
     try:
         with open ("physics_data_rocket.csv", "r", newline="") as file:
 
-            """In the data set, there are two columns: time(s) and Vy(m/s). Vy represents the vertical (y) component of the velocity of the rocket"""
-            """The data does not need to be cleaned because it comes from an experiment I did in my first semester and there are no missing or invalid data and all values make sense"""
+            """In the data set, there are two columns: time(s) and Vy(m/s). Vy represents the vertical (y) component of the velocity of the rocket."""
+            """The data does not need to be cleaned because it comes from an experiment I did in my first semester and there are no missing or invalid data and all values make sense."""
 
             reader = csv.reader(file)
             next(reader) #skip the header row
@@ -111,11 +111,11 @@ def plot_regression(x, y, y_pred, r2):
 
 """
 Linear regression relation:
-From the graph and the linear regression, we can see that as time passes, the velocity decreases until it reaches 0 and then it becomes negative
-This makes sens because this is a physics experiment where we launched a rocket into the air and calculated its vertical velocity component over time after it reached its maximal height
-The data is not perfect because the data analyzer used to convert the video of our rocket into real data was not very precise
-The R2 value represents how well the trendline fits the data points
-In this case, it is 0.931
+From the graph and the linear regression, we can see that as time passes, the velocity decreases until it reaches 0 and then it becomes negative.
+This makes sense because this is a physics experiment where we launched a rocket into the air and calculated its vertical velocity component over time after it reached its maximal height.
+The data is not perfect because the data analyzer used to convert the video of our rocket into real data was not very precise.
+The R² value represents how well the trendline fits the data points.
+In this case, it is 0.931.
 """
 
 #plot the data (scatter plot)
