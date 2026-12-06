@@ -78,7 +78,7 @@ def model_data(x, y):
     m = model.coef_[0] #slope (average acceleration)
     b=model.intercept_ #intercept
     #print the slope and intercept
-    print(f"Slope: {m:.3f} m/s**2")
+    print(f"Slope: {m:.3f} m/s²")
     print(f"Intercept: {b:.3f} m/s")
 
     #predict the velocity for 2 sec (test model)
@@ -90,7 +90,7 @@ def model_data(x, y):
 
     #print R2
     r2 = r2_score(y, y_pred)
-    print(f"R^2: {r2:.3f}")
+    print(f"R²: {r2:.3f}")
 
     return model, y_pred, r2
 
@@ -100,7 +100,7 @@ def plot_regression(x, y, y_pred, r2):
     #plot the data and the linear regression line
     plt.figure(figsize=(7,5))
     plt.scatter(x, y, color = "purple", s=15, label="Actual Data")
-    plt.plot(x, y_pred, color="pink", label=f"Regression Line (R2 = {r2:.3f})")
+    plt.plot(x, y_pred, color="pink", label=f"Regression Line (R² = {r2:.3f})")
     plt.xlabel("Time (s)")
     plt.ylabel("Velocity (m/s)")
     plt.title("Linear Regression: Time vs Velocity")
@@ -117,8 +117,6 @@ The data is not perfect because the data analyzer used to convert the video of o
 The R2 value represents how well the trendline fits the data points
 In this case, it is 0.931
 """
-
-
 
 #plot the data (scatter plot)
 def plot_data(x, y):
@@ -139,7 +137,7 @@ def plot_line(x,y):
     plt.figure(figsize=(8,5))
     plt.plot(x,y,color="teal", label="Measured velocity")
     #horizontal line at v=0, where the line crosses it is the highest point of the flight
-    plt.axhline(0, color="red", linestyle="--", label="v=0 (highest point)")
+    plt.axhline(0, color="red", linestyle="--", label="v = 0 m/s (highest point)")
     plt.title("Change of the Rocket Velocity Over Time")
     plt.xlabel("Time (s)")
     plt.ylabel("Velocity (m/s)")
@@ -185,11 +183,11 @@ def polynomial_regression(x,y,degree=2):
     model = LinearRegression()
     model.fit(x_poly, y)
     y_prediction = model.predict(x_poly)
-    r2 = r2_score(y,y_prediction) #calculate r^2 value
+    r2 = r2_score(y,y_prediction) #calculate R² value
 
     #print the equation and R2
-    print(f"v={model.coef_[2]:.2f}*t^2 {model.coef_[1]:+.2f} * t {model.intercept_:+.2f}")
-    print(f"R2: {r2:.3f}")
+    print(f"v={model.coef_[2]:.2f} * t² {model.coef_[1]:+.2f} * t {model.intercept_:+.2f}")
+    print(f"R²: {r2:.3f}")
 
     #predict velocity at same time as linear regression
     new_velocity = model.predict(poly_features.transform([[2]]))
@@ -202,8 +200,8 @@ def plot_polynomial(x,y,y_pred, y_prediction, r2_linear, r2_poly):
     #polynomial curve added to the graph
     plt.figure(figsize=(8,5))
     plt.scatter(x,y, color="pink", s=15, label="Actual data") #for the data
-    plt.plot(x,y_pred, color="orange", linestyle="--", label=f"Linear model (R2 = {r2_linear:.3f})")
-    plt.plot(x,y_prediction, color = "teal", label=f"Polynomial model (R2 = {r2_poly:.3f})") #polynomial regression curve
+    plt.plot(x,y_pred, color="orange", linestyle="--", label=f"Linear model (R² = {r2_linear:.3f})")
+    plt.plot(x,y_prediction, color = "teal", label=f"Polynomial model (R² = {r2_poly:.3f})") #polynomial regression curve
     plt.title("Velocity (m/s) as a function of time (s)")
     plt.xlabel("Time (s)")
     plt.ylabel("Velocity (m/s)")
@@ -234,19 +232,19 @@ def main():
     plot_regression(x,y,y_pred, r2_linear)
 
     #Call back to polynomial regression and plot prediction curve
-    print("\nPolynomial regression (degree = 2") #title
+    print("\nPolynomial regression (degree = 2)") #title
     poly_features, y_prediction, r2_poly, poly_model = polynomial_regression(x,y,2)
     plot_polynomial(x,y,y_pred, y_prediction, r2_linear, r2_poly)
 
     #compare two models
     if r2_poly > r2_linear:
-        print("\nThe polynomial model fits the data better than the linear model because it has a higher R2"
+        print("\nThe polynomial model fits the data better than the linear model because it has a higher R² "
               "than the linear model.")
     elif r2_poly < r2_linear:
         print("\nThe polynomial model does not fit better than the linear model because the linear model has a "
-              "higher R2 than the polynomial model.")
+              "higher R² than the polynomial model.")
     else:
-        print("\nBoth models have the same R2.")
+        print("\nBoth models have the same R².")
 
     #Save results in csv file
     save_results(x,y,y_pred,y_prediction)

@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="i added compared the linear model and the polynomial model in the main function">
+    <list default="true" id="3a830c14-caf6-4978-9296-84209fe8c00c" name="Changes" comment="i added the csv file">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Data visualization and ouput data.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/physics_data_rocket.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Completed_Code.py" beforeDir="false" afterPath="$PROJECT_DIR$/Completed_Code.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,23 +42,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0542584880232977" />
-      <entry key="MS500" value="2.045690897908362" />
-      <entry key="S2" value="5.709978665319366" />
-      <entry key="S5" value="11.058164338648425" />
-      <entry key="S10" value="17.01711557922287" />
-      <entry key="S30" value="33.76277965162698" />
-      <entry key="S60" value="51.6683737416174" />
-      <entry key="M2" value="72.06417804590535" />
-      <entry key="M5" value="100.42705910528437" />
-      <entry key="M10" value="134.41399941355516" />
-      <entry key="M15" value="164.9708173484288" />
-      <entry key="M30" value="227.95310094184086" />
-      <entry key="H1" value="284.37475964076026" />
-      <entry key="H2" value="322.9705988268602" />
-      <entry key="H4" value="345.66145134082285" />
-      <entry key="D1" value="366.5792444049797" />
-      <entry key="W1" value="370.36343155270663" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000025513" />
+      <entry key="S5" value="1.0000237104938152" />
+      <entry key="S10" value="1.0059493074474155" />
+      <entry key="S30" value="1.3349153742373812" />
+      <entry key="S60" value="1.9872966216496128" />
+      <entry key="M2" value="2.7147213031050486" />
+      <entry key="M5" value="3.3965020510643265" />
+      <entry key="M10" value="3.6809841875935794" />
+      <entry key="M15" value="3.790231674204832" />
+      <entry key="M30" value="5.390428066917931" />
+      <entry key="H1" value="27.29287816311748" />
+      <entry key="H2" value="97.62425058029815" />
+      <entry key="H4" value="192.36090610797982" />
+      <entry key="D1" value="341.9870599290887" />
+      <entry key="W1" value="377.6908228951727" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -81,23 +80,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0194288051804037" />
-      <entry key="MS500" value="2.034571313978466" />
-      <entry key="S2" value="5.702544658790008" />
-      <entry key="S5" value="11.052130639789508" />
-      <entry key="S10" value="17.009348487438203" />
-      <entry key="S30" value="33.72965462980264" />
-      <entry key="S60" value="51.61002434073468" />
-      <entry key="M2" value="72.00045718901323" />
-      <entry key="M5" value="100.38189515520023" />
-      <entry key="M10" value="134.3805261744153" />
-      <entry key="M15" value="164.94159150339704" />
-      <entry key="M30" value="227.93113414247827" />
-      <entry key="H1" value="284.3604485236245" />
-      <entry key="H2" value="322.9623048332743" />
-      <entry key="H4" value="345.65697009610375" />
-      <entry key="D1" value="366.5784462365978" />
-      <entry key="W1" value="370.36331620398914" />
+      <entry key="MS100" value="0.8827029962906549" />
+      <entry key="MS500" value="0.9753554615276419" />
+      <entry key="S2" value="0.9937810933250911" />
+      <entry key="S5" value="0.9975314342712602" />
+      <entry key="S10" value="1.004694248327378" />
+      <entry key="S30" value="1.3343108907828622" />
+      <entry key="S60" value="1.9867952983831227" />
+      <entry key="M2" value="2.7143561060118873" />
+      <entry key="M5" value="3.3963123271918487" />
+      <entry key="M10" value="3.6808801417471004" />
+      <entry key="M15" value="3.790158933642479" />
+      <entry key="M30" value="5.390251671084016" />
+      <entry key="H1" value="27.291718349683848" />
+      <entry key="H2" value="97.6218975862741" />
+      <entry key="H4" value="192.35851767779207" />
+      <entry key="D1" value="341.9863398560043" />
+      <entry key="W1" value="377.6907090019286" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -403,7 +402,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796489510860</updated>
     </task>
-    <option name="localTasksCounter" value="29" />
+    <task id="LOCAL-00029" summary="i added the csv file">
+      <option name="closed" value="true" />
+      <created>1796507660626</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1796507660626</updated>
+    </task>
+    <option name="localTasksCounter" value="30" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -443,7 +450,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="add import" />
     <MESSAGE value="add comment: explain the data and why don't need to clean" />
     <MESSAGE value="skip header, transfrom text to number andd times and velocities to empy list" />
     <MESSAGE value="handle the file if issues" />
@@ -468,6 +474,7 @@
     <MESSAGE value="cleaning up the code" />
     <MESSAGE value="cleaning up the code." />
     <MESSAGE value="i added compared the linear model and the polynomial model in the main function" />
-    <option name="LAST_COMMIT_MESSAGE" value="i added compared the linear model and the polynomial model in the main function" />
+    <MESSAGE value="i added the csv file" />
+    <option name="LAST_COMMIT_MESSAGE" value="i added the csv file" />
   </component>
 </project>
