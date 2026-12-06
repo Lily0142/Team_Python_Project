@@ -3,7 +3,6 @@
 
 import csv #to read csv file
 import numpy as np #arrays for scikit-learn
-import matplotlib.pyplot as plt #scatter plot and line plots
 from sklearn.linear_model import LinearRegression #linear regression
 from sklearn.preprocessing import PolynomialFeatures #polynomial regression
 from sklearn.metrics import r2_score #to measure how well our model fits
